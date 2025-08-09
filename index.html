@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stylimg Pages</title>
+    <style>
+        body {
+            /* This makes the body of the page a container for our table */
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            /* This is the container for the three boxes */
+            display: flex; /* This is what makes the boxes sit side-by-side */
+            width: 80%; /* Adjust this to change the width of the whole table */
+            border: 1px solid black; /* A border for the whole container */
+        }
+
+        .box {
+            /* This styles each individual box */
+            flex-grow: 1; /* This makes the boxes grow to be an equal width */
+            padding: 20px; /* Adds space inside the boxes */
+            text-align: center; /* Centers the text inside the boxes */
+        }
+
+        /* This styles the borders between the boxes */
+        .box + .box {
+            border-left: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="box">Tonys Box One</div>
+        <div class="box">Anthonys Box Two</div>
+        <div class="box">Des Box Three</div>
+
+
+
+      
+    </div>
+
+
+
+
+
+</body>
+
+  
+</html>
